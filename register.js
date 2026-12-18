@@ -97,6 +97,7 @@
     out._replyto = data.email;
     out._autoresponse = 'Thanks for registering for the NextGen STEM Hackathon on Saturday, November 28, 2026. '
       + 'You\'re on the list. It\'s online, so you can join from anywhere. We\'ll email you the link to join, the start time and anything else you need before the day. '
+      + 'Join our Discord to find teammates and get updates: https://discord.gg/xs9qxkxvJS '
       + 'Questions? Just reply to this email.';
 
     // 1. Add a row to the Google Sheet. Google doesn't let the page read its

@@ -46,6 +46,14 @@ h1 {
 .facts li { border: 2px solid var(--text); padding: 6px 10px; }
 .facts li:first-child { background: var(--gold); border-color: var(--gold); color: var(--bg); }
 
+.discord {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 24px;
+  font: 700 16px var(--mono); text-decoration: none;
+  border: 2px solid var(--text); color: var(--text); padding: 12px 18px;
+}
+.discord:hover { background: var(--text); color: var(--bg); }
+.discord:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+
 .btn {
   display: inline-block;
   font: 700 16px var(--mono); text-decoration: none;
