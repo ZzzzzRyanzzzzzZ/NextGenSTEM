@@ -1,6 +1,6 @@
 # NextGen STEM Hackathon
 
-The website for the NextGen STEM Hackathon, Saturday, November 28, 2026.
+The website for the NextGen STEM Hackathon, December 26, 2026 to January 2, 2027.
 
 Live at https://nextgenstem.xyz (hosted on Vercel; every push to `main` deploys).
 
